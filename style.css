@@ -1,0 +1,26 @@
+:root { --paper:#F3EDDF; --deep:#E8DFCB; --ink:#2E5E63; --text:#2A2620; --soft:#5E5547; --line:#6B6152; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--text); font:18px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+a { color:var(--ink); }
+header { position:relative; text-align:center; padding:56px 20px 40px; min-height:420px; }
+header:before { content:""; position:absolute; inset:0; background:url(img/coast.png) bottom center / 1100px auto no-repeat; opacity:.28;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0%, #000 55%); mask-image:linear-gradient(to bottom, transparent 0%, #000 55%); }
+header > * { position:relative; }
+header img.icon { width:112px; height:112px; border-radius:24px; box-shadow:0 6px 20px rgba(0,0,0,.15); }
+h1 { font-size:56px; font-weight:600; margin:16px 0 4px; letter-spacing:.5px; }
+.tag { font-style:italic; color:var(--soft); margin:0 0 24px; }
+.btn { display:inline-block; padding:12px 26px; border-radius:999px; background:var(--ink); color:var(--paper); text-decoration:none; font-weight:600; }
+.btn.paper { background:transparent; color:var(--ink); border:1px solid var(--ink); }
+main { max-width:860px; margin:0 auto; padding:24px 20px 60px; }
+.rule { display:flex; align-items:center; gap:14px; text-transform:uppercase; letter-spacing:3px; font-size:13px; color:var(--soft); margin:42px 0 18px; }
+.rule:before, .rule:after { content:""; flex:1; border-top:1px solid rgba(107,97,82,.4); }
+.stamps { display:grid; grid-template-columns:repeat(auto-fill,minmax(130px,1fr)); gap:22px; }
+.stamps img { width:100%; box-shadow:0 3px 8px rgba(0,0,0,.15); transform:rotate(var(--r,0deg)); background:#fff; }
+.features { columns:2 280px; column-gap:40px; padding-left:20px; }
+.features li { margin-bottom:8px; break-inside:avoid; }
+.card { background:rgba(255,255,255,.45); border:1px solid rgba(107,97,82,.3); border-radius:18px; padding:20px 24px; margin:14px 0; }
+.card h3 { margin:0 0 6px; font-size:19px; }
+footer { text-align:center; color:var(--soft); font-size:14px; padding:30px 20px 50px; }
+.page { max-width:720px; margin:0 auto; padding:40px 20px 60px; }
+.page h1 { font-size:38px; }
+.back { font-size:15px; }
